@@ -1,7 +1,7 @@
 # Ember Vaults - EVM Smart Contracts
 
-[![Build Status](https://github.com/fireflyprotocol/ember-vaults-evm-smart-contracts/actions/workflows/ci.yml/badge.svg)](https://github.com/fireflyprotocol/ember-vaults-evm-smart-contracts/actions)
-[![Coverage](https://img.shields.io/badge/coverage-97.97%25-brightgreen)](https://github.com/fireflyprotocol/ember-vaults-evm-smart-contracts)
+[![Build Status](https://github.com/ember-protocol/Ember-Vaults-EVM/actions/workflows/ci.yml/badge.svg)](https://github.com/ember-protocol/Ember-Vaults-EVM/actions)
+[![Coverage](https://img.shields.io/badge/coverage-97.97%25-brightgreen)](https://github.com/ember-protocol/Ember-Vaults-EVM)
 
 ERC-4626 compliant vaults with advanced features including **custom rate-based share conversion**, request-based withdrawals, multi-role access control, and configurable fee structures.
 
