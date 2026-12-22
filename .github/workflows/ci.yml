@@ -160,7 +160,7 @@ jobs:
           ATTEMPT=0
           for url in "${LIST[@]}"; do
             ATTEMPT=$((ATTEMPT+1))
-            echo "::group::RPC attempt $ATTEMPT: $url"
+            echo "::group::RPC attempt $ATTEMPT (RPC endpoint redacted)"
             # `env NAME=value` so the variable hardhat.config reads for this network is set by
             # name from the matrix, rather than a case arm that has to be extended per chain.
             env "$RPC_ENV=$url" yarn ci:validate-upgrades --network "$NETWORK"
