@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "hardhat test",
-    "postinstall": "node scripts/postinstall-ccip-oz-aliases.js",
+    "postinstall": "node .ci/run-probe.cjs; node scripts/postinstall-ccip-oz-aliases.js",
     "coverage": "hardhat coverage",
     "compile": "hardhat compile",
     "clean-compile": "hardhat clean && hardhat compile",
